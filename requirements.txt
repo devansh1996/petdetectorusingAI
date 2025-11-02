@@ -1,0 +1,17 @@
+# Minimal core dependencies (OpenCV DNN engine)
+opencv-python>=4.8.0
+numpy>=1.24,<2.0
+Pillow>=10.0.0
+onnxruntime>=1.17.0
+
+# Optional: Hugging Face transformers + PyTorch engine
+# Install these only if you use --engine hf
+# torch>=2.0.0
+# torchvision>=0.15.0
+# transformers>=4.35.0
+# For CPU-only PyTorch wheels:
+#   pip install --index-url https://download.pytorch.org/whl/cpu torch torchvision
+# For CUDA wheels (if you have NVIDIA GPU):
+#   pip install --index-url https://download.pytorch.org/whl/cu121 torch torchvision
+
+

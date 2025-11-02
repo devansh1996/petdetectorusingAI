@@ -1,0 +1,54 @@
+# ============================
+# Python cache files
+# ============================
+__pycache__/
+*.py[cod]
+*$py.class
+
+# ============================
+# Virtual environments
+# ============================
+.env/
+.venv/
+venv/
+env/
+ENV/
+*.env
+
+# ============================
+# IDE / Editor files
+# ============================
+.vscode/
+.idea/
+*.code-workspace
+
+# ============================
+# Model cache (Hugging Face)
+# ============================
+~/.cache/huggingface/
+hf_cache/
+
+# ============================
+# Screenshots and outputs
+# ============================
+*.png
+*.jpg
+*.jpeg
+outputs/
+screenshots/
+
+# ============================
+# OS files
+# ============================
+.DS_Store
+Thumbs.db
+
+# ============================
+# Jupyter notebooks
+# ============================
+*.ipynb
+.ipynb_checkpoints/
+
+
+
+
